@@ -8,3 +8,5 @@ The minimum product viable would define three roles:
 
 Sitemap:
 
+![Sitemap basic](blob/sitemapbasic.png)
+
