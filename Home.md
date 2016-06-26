@@ -8,4 +8,4 @@ The goal of LeanMood is to become a lightweight, easy to use, online training pl
 
 [MVP - Minimum Product Viable](mvp)
 
-User Stories backlog / Ideas
+[User Stories backlog / Ideas](Backlog)
