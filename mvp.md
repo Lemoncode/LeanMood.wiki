@@ -6,7 +6,11 @@ The minimum product viable would define three roles:
 * Trainer: A trainer, can access a given course, define and upload content and evaluate the students work.
 * Admin: An admin can create/delete trainings, and create users / grant access.
 
-Sitemap:
+## Sitemap
 
 ![Sitemap basic](blob/sitemapbasic.png)
+
+## Mocks
+
+
 
