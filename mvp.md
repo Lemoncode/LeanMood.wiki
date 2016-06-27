@@ -12,5 +12,5 @@ The minimum product viable would define three roles:
 
 ## Mocks
 
-
+[Mocks UI Student area](studentmocks)
 
