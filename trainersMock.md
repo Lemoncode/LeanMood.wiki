@@ -12,15 +12,15 @@
 
 ## Main Toc Raw
 
-![login](./blob/leMainTocRaw.png)
+![Main toc raw](./blob/leMainTocRaw.png)
 
 ## Main Toc Preview
 
-![login](./blob/leMainToc Preview.png)
+![Main toc preview](./blob/leMainToc Preview.png)
 
 ## Upload File
 
-![login](./blob/leUpload file.png)
+![upload](./blob/leUpload file.png)
 
 ## Add delivery
 
@@ -28,4 +28,4 @@ In progress...
 
 ## Evaluate delivery
 
-In Progress...
+![Evaluate Delivery](./blob/leEvaluate.png)
