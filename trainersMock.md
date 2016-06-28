@@ -4,11 +4,11 @@
 
 ## Lecturers trainings
 
-![login](./blob/leLecturerTrainings.png)
+![trainings](./blob/leLecturerTrainings.png)
 
 ## Training Dashboard
 
-![login](./blob/leTrainingDashboard.png)
+![dashboard](./blob/leTrainingDashboard.png)
 
 ## Main Toc Raw
 
@@ -24,7 +24,7 @@
 
 ## Add delivery
 
-In progress...
+![Add Delivery](./blob/leAddDelivery.png)
 
 ## Evaluate delivery
 
