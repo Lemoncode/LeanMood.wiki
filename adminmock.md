@@ -4,7 +4,7 @@
 
 ## Dashboard
 
-![login](./blob/leLogin.png)
+![login](./blob/adAdmin Dashboard.png)
 
 ## Trainings
 
