@@ -12,4 +12,4 @@ The goal of LeanMood is to become a lightweight, easy to use, online training pl
 
 # Technical Design
 
-[Architecture overview](architecture)
+[Solutions breakdown](solutions)
