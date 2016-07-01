@@ -16,3 +16,6 @@ A basic second level breakdown of the library:
 * One of the main folders that will hang from the _src_ is the _components_ one, this subfolder will contain the implementation details from the widget to be implemented, the styles for that component and a spec subfolder that will contains the units tests specific of the component being implemented.
 
 * Under the samples folder there are isolated applications that will serve as showcase / playground for each of the components being implemented (this samples won't be included in the lib or dist bundle).
+
+
+![second level breakdown](blob/tdSecondLevel.png)
