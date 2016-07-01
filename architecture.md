@@ -8,7 +8,12 @@ We will break the development into three main areas:
 
 * Markdown library: we are now in the process of evaluating markdown libraries, probably we will need to customize / extend them, this library would be the entry point for this.
 
-We have the following solution structure proposal:
+We have the following solution structure proposal(*):
 
 ![modules](blob/tdModules.png)
 
+(*) lm prefix stands for "LeanMood", we will use this to avoid namespace collisions with other libraries.
+
+An overview of what can hold each of the modules:
+
+![breakdown](blob/tdSampleBreakdown.png)
