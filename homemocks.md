@@ -1,3 +1,3 @@
 # Home page
 
-![home](blob/home.png)
+![home](./blob/Home.png)
