@@ -12,7 +12,7 @@ We have the following solution structure proposal(*):
 
 ![modules](blob/tdModules.png)
 
-(*) lm prefix stands for "LeanMood", we will use this to avoid namespace collisions with other libraries.
+__(*) **lm** prefix stands for **"LeanMood"**, we will use this to avoid namespace collisions with other libraries.___
 
 An overview of what can hold each of the modules:
 
