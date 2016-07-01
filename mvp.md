@@ -16,3 +16,5 @@ The minimum product viable would define three roles:
 
 [Mocks UI Trainer area](trainersMock)
 
+adminmock
+
