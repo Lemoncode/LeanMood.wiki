@@ -1,4 +1,4 @@
-# Architecture overview
+# Solutions breakdown
 
 We will break the development into three main areas:
 
