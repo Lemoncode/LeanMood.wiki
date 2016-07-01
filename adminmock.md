@@ -2,9 +2,13 @@
 
 ![login](./blob/leLogin.png)
 
+## Dashboard
+
+![login](./blob/leLogin.png)
+
 ## Trainings
 
-![login](./blob/adLogin.png)
+![Trainings](./blob/adAdmin Dashboard.png)
 
 ## Edit Training
 
