@@ -8,7 +8,7 @@
 
 ## Trainings
 
-![Trainings](./blob/adAdmin Dashboard.png)
+![Trainings](./blob/adTrainings.png)
 
 ## Edit Training
 
