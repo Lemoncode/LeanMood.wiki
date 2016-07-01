@@ -10,3 +10,5 @@ We will break the development into three main areas:
 
 We have the following solution structure proposal:
 
+![modules](blob/tdModules.png)
+
