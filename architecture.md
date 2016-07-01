@@ -1,0 +1,12 @@
+# Architecture overview
+
+We will break the development into three main areas:
+
+* Application: main application, contains the page, specific application components and api interaction (rest layer etc...), business logic....
+
+* Reusable widgets library: we will create a library that will hold the implementation of generic components (e.g. thumbnail components, file upload component). This library could be resued in other projects.
+
+* Markdown library: we are now in the process of evaluating markdown libraries, probably we will need to customize / extend them, this library would be the entry point for this.
+
+We have the following solution structure proposal:
+
