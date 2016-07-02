@@ -1,5 +1,14 @@
 # Solutions breakdown
 
+We wil make a main division in our project:
+
+* Backend: this will contain rest api, data access, server side business logic...
+* Frontend: pure front end project (no server side scripting), HTML / JS based.
+
+## Backend
+
+## Frontend
+
 We will break the development into three main areas:
 
 * Application: main application, contains the page, specific application components and api interaction (rest layer etc...), business logic....
