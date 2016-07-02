@@ -7,6 +7,8 @@ We wil make a main division in our project:
 
 ## Backend
 
+TODO: Define backend solutions structure, taking into account that we will base it on Express + Mongoose + MongoDB.
+
 ## Frontend
 
 We will break the development into three main areas:
