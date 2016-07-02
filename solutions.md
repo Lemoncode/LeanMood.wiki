@@ -7,7 +7,7 @@ We wil make a main division in our project:
 
 ## Backend
 
-TODO: Define backend solutions structure, taking into account that we will base it on Express + Mongoose + MongoDB.
+_TODO: Define backend solutions structure, taking into account that we will base it on Express + Mongoose + MongoDB._
 
 ## Frontend
 
