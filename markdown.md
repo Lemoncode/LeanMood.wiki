@@ -21,6 +21,8 @@ We need to cover the following scenarios:
 
 ** Markdown**
 
+We are going to use a react library based on markdown-it: markdown-react-js (https://github.com/alexkuz/markdown-react-js)
+
 - 00 Read only mark down.
 - 01 Two views (edit mode / preview).
 - 03 Toolbar view.
