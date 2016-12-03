@@ -70,3 +70,19 @@ Only for the admin module.
         * **containers**
           * _listPageContainer.ts_
         * _index.ts_
+      * **detail**
+        * **actions**
+        * **components**
+        * **containers**
+        * _index.ts_
+    * **student**
+      * **list**
+        * **actions**
+        * **components**
+        * **containers**
+        * _index.ts_
+      * **detail**
+        * **actions**
+        * **components**
+        * **containers**
+        * _index.ts_
