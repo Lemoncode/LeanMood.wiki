@@ -28,3 +28,45 @@ We have the following solution structure proposal(*):
 An overview of what can hold each of the modules:
 
 ![breakdown](blob/tdSampleBreakdown.png)
+
+### Page folder structure
+
+#### First level
+
+* **src**
+  * **common**
+    * **actions**
+    * **components**
+  * **model**
+  * **pages**
+  * **reducers**
+  * **rest-api**
+  * **validations**
+
+#### Second level
+
+Only for the admin module.
+
+* **pages**
+  * **admin**
+    * **home**
+    * **training**
+      * **list**
+      * **detail**
+    * **student**
+      * **list**
+      * **detail**
+    * **permission**
+
+### Third level
+
+* **pages**
+  * **admin**
+    * **training**
+      * **list**
+        * **actions**
+        * **components**
+          * _listPage.tsx_
+        * **containers**
+          * _listPageContainer.ts_
+        * _index.ts_
