@@ -20,9 +20,18 @@
 
 ## Upload File
 
+This ui mock needs an update:
+
+  - It should follow the panel approach (no modal dialog).
+  - It should display a list of files already uploaded where the user can pick or let the user upload a new file.
+
 ![upload](./blob/leUpload file.png)
 
 ## Add delivery
+
+This ui mock needs an update:
+
+  - It should display a list of delveries already defined, and let the user create a new one if needed.
 
 ![Add Delivery](./blob/leAddDelivery.png)
 
