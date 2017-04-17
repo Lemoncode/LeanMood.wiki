@@ -4,7 +4,7 @@
 
 ## Dashboard
 
-![login](./blob/adAdmin Dashboard.png)
+![login](./blob/adAdmin%20Dashboard.png)
 
 ## Trainings
 
@@ -12,9 +12,9 @@
 
 ## Edit Training
 
-![Main](./blob/adEdit Training - Main.png)
-![Trainers](./blob/adEdit Training - Trainers.png)
-![Students](./blob/adEdit Training - Students.png)
+![Main](./blob/adEdit%20Training%20-%20Main.png)
+![Trainers](./blob/adEdit%20Training%20-%20Trainers.png)
+![Students](./blob/adEdit%20Training%20-%20Students.png)
 
 ## Students
 
@@ -22,8 +22,8 @@
 
 ## Edit Student
 
-![Main](./blob/adEditStudent - Main.png)
-![Trainers](./blob/adEditStudent - Trainings.png)
+![Main](./blob/adEditStudent%20-%20Main.png)
+![Trainers](./blob/adEditStudent%20-%20Trainings.png)
 
 
 
