@@ -16,7 +16,7 @@
 
 ## Main Toc Preview
 
-![Main toc preview](./blob/leMainToc Preview.png)
+![Main toc preview](./blob/leMainToc%20Preview.png)
 
 ## Upload File
 
@@ -25,7 +25,7 @@ This ui mock needs an update:
   - It should follow the panel approach (no modal dialog).
   - It should display a list of files already uploaded where the user can pick or let the user upload a new file.
 
-![upload](./blob/leUpload file.png)
+![upload](./blob/leUpload%20file.png)
 
 ## Add delivery
 
