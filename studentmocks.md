@@ -12,7 +12,7 @@
 
 ## Content Page
 
-![content page](blob/stContent Pages.png)
+![content page](blob/stContent%20Pages.png)
 
 ## Excercise Delivery
 
