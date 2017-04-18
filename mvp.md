@@ -1,9 +1,9 @@
-# Minimum Product Viable
+# Minimum Viable Product
 
-The minimum product viable would define three roles:
+The minimum viable product would define three roles:
 
-* Student: An student can access to one or many trainings, he can navigate through the content, download documents, upload excercises and check his scores.
-* Trainer: A trainer, can access a given course, define and upload content and evaluate the students work.
+* Student: A student can access to one or many trainings, he can navigate through the content, download documents, upload exercises and check his scores.
+* Trainer: A trainer can access a given course, define and upload content and evaluate the student's work.
 * Admin: An admin can create/delete trainings, and create users / grant access.
 
 ## Sitemap
