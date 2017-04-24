@@ -17,3 +17,7 @@ The goal of LeanMood is to become a lightweight, easy to use, online training pl
 [lm-ui structure](lm-ui-structure)
 
 [Markdown edition capabilities](markdown)
+
+# Standards
+
+[Development workflow](devworkflow)
