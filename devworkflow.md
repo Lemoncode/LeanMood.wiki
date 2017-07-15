@@ -6,7 +6,7 @@ Development flow for new features:
 
 1. Start by creating stateless components, just pure mock, advantage of this approach:
    - We focus on understanding functionallity.
-   - We will detect which components needs to be broken down into subcomponents.
+   - We will detect which components need to be broken down into subcomponents.
    - We have something visual that can be discussed.
 2. Then migrate to a root component that will contain a mock state plus event functions:
    - This will let us play with data and mocked actions like (just functions in the root state) without
