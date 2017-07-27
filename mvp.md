@@ -14,6 +14,8 @@ The minimum viable product would define three roles:
 
 [Mock UI Home](homemocks)
 
+[Mock UI Roles area](rolesmocks)
+
 [Mocks UI Student area](studentmocks)
 
 [Mocks UI Trainer area](trainersMock)
