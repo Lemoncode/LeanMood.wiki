@@ -13,3 +13,5 @@ https://stackoverflow.com/questions/9756837/prevent-html5-video-from-being-downl
 AWS Cloud front:
 
 http://docs.aws.amazon.com/AmazonCloudFront/latest/DeveloperGuide/PrivateContent.html
+
+https://forums.aws.amazon.com/thread.jspa?messageID=281582
