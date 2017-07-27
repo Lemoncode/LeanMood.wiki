@@ -15,6 +15,7 @@
 ![Main](./blob/adEdit%20Training%20-%20Main.png)
 ![Trainers](./blob/adEdit%20Training%20-%20Trainers.png)
 ![Students](./blob/adEdit%20Training%20-%20Students.png)
+![Students - Add](./blob/EditTrainingStudentsAdd.png)
 
 ## Students
 
