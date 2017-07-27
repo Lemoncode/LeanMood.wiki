@@ -24,4 +24,4 @@ The goal of LeanMood is to become a lightweight, easy to use, online training pl
 
 # KB
 
-[React Video Player](video)
+[Video Streaming and Player](video)
