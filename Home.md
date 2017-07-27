@@ -21,3 +21,7 @@ The goal of LeanMood is to become a lightweight, easy to use, online training pl
 # Standards
 
 [Development workflow](devworkflow)
+
+# KB
+
+[React Video Player](video)
